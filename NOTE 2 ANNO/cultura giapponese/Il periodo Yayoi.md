@@ -1,4 +1,4 @@
-Il Yayoi jidai inizia nel 300 a.C. circa, e finisce circa alla metà del III secolo d.C.  
+Il *Yayoi jidai* inizia nel 300 a.C. circa, e finisce circa alla metà del III secolo d.C.  
 Il nome non ha significato.  
 
 In questo periodo arrivarono bronzo e ferro, e molti vasi invece di essere in terracotta vennero fatti in metallo.  

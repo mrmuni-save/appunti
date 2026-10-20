@@ -894,3 +894,6 @@ nome めし　名詞
 きっと　forse, sicuramente (90%)  
 
 国立　こくりつ　statale  
+
+いっしょけんめい = impegnarsi duramente  
++ = たす  

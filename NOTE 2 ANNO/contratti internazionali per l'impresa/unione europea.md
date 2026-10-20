@@ -12,3 +12,7 @@ I regolamenti, dato che sono direttamente applicabili, sono ufficiali in tutte l
 
 L'Unione Europea ha anche potere giudiziario, esercitato dalla Corte di Giustizia (composto da più parti), che garantisce il rispetto del diritto dell'UE, e la sua corretta interpretazione e applicazione.  La CdG può condannare uno Stato a pagare sanzioni.  
 La CdG ha un procedimento di **rinvio pregiudiziale**: qualora ci fosse una controversia tra privati, è la CdG, su richiesta dei giudici nazionali, a interpretare il diritto dell'UE; quindi per sapere come interpreare le norme dell'UE bisogna verificare come le ha interpretate la CdG.  
+
+L'UE ha le sue norme, ma se l'UE stipula un trattato quest'ultimo prevale.  
+Esistono però clausole di deconnessione: generalmente tra stati membri, vi è il permesso di usare il regolamento invece della convenzione.  
+Esempio: convenzione Lugano 2007: clausola di deconnessione dice che questa stessa convenzione non pregiudica il regolamento Bruxelles 1215\/2012, e quindi il regolamento di Bruxelles prevale.  
