@@ -58,3 +58,6 @@ Gli olandesi vivono come olandesi anche se sono a Dejima, si fanno spedire il lo
 Gli olandesi lavoravano per la compagnia delle indie orientali, e quindi portano in Giappone tante nuove spezie. In più gli olandesi stavano seduti, su sedie tipo poltrone, avevano forchetta e coltello, la tovaglia...  
 
 Olanda in giapponese si dice オランダ, e gli studi sull'Olanda si chiamano オランダ学, ma nasce la parola "rangaku" (ran da oranda), ossia studio di cultura straniera (europea in generale, ma la fonte erano sempre gli olandesi), e chi studiava la materia si chiamava orandagakusha.  
+
+Gli olandesi portano anche molti libri di medicina, e da qui il Giappone inizia a fare vivisezione sugli animali (lo hanno imparato dagli olandesi).  
+I giapponesi importarono libri di medicina anche dalla Cina, mentre sulla veterinaria erano più avanti in quanto gli animali erano sacri ed importanti, e la cura di animali come il cavallo era rilevante per i Bushu.  

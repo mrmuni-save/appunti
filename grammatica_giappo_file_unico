@@ -1,0 +1,524 @@
+GUARDARE PAG 164 PDF MNN
+
+
+
+--- 
+#### Struttura della frase
+
+La frase, in giapponese, è scritta nell'ordine ***soggetto*** - ***oggetto*** - ***verbo*** ***。***
+La parte principale è il verbo, mentre tutte le altre parti vengono chiamate ***[[#Gli argomenti di una frase|argomenti]]***
+Ogni parte del discorso è seguita da una o più particelle grammaticali, chiamate ***[[#I morfemi|morfemi]]***
+
+---
+#### Gli aggettivi
+
+Gli aggettivi si comportano come fossero verbi: non hanno genere o numero, ma si coniugano
+
+---
+#### I morfemi
+
+Un morfema è una particella grammaticale che accompagna ogni parola in giapponese, seguendola.
+I morfemi vengono scritti in **hiragana** (*mettere link a sezione hiragana*), e mettono in correlazione i vari argomenti con il verbo.
+L'***avverbio*** può non avere particelle.
+
+--- 
+#### Gli argomenti di una frase
+
+Un verbo può avere ***da 1 a 4 argomenti*** (*valenza*), in base al ***verbo***:
+Alcuni verbi, come *mangiare*, in italiano non richiedono un oggetto, mentre in giapponese si (*cosa viene mangiato, che pasto è, oppure un riempitivo come "pasto generico"*)
+
+- ##### Frasi ad un argomento: 
+	- soggetto ``が`` verbo -``。``
+	- Si usa questa struttura nel caso il verbo sia intransitivo. L'entità coinvolta nell'azione è una sola può essere ***agente***, oppure  ***paziente***. Tra ***agente*** e ***paziente*** non esiste ***alcuna differenza***. 
+	- esempio: in *Pierino saltella*, *Pierino* è l'unica entità (o argomento) che il verbo *saltellare* ammette, ed è un agente. Nella frase *Pierino inciampa*, *Pierino* è un paziente, ma la struttura rimane identica. La frase finale in giapponese risulterebbe essere *Pierino* ***ga*** *saltellare* **。**
+- ##### Frasi a due argomenti
+	- soggetto ``が`` oggetto ``を`` verbo -``。``
+	- Si usa questa struttura nel caso il verbo sia transitivo, e ammette un oggetto.
+	- Esempio: in *Pierino mangia la meringata*, *Pierino* è l'agente, mentre *la meringata* è il paziente. La frase finale risulterebbe essere *Pierino* ***ga*** *meringata* ***wo*** *mangiare*。
+		- In questo esempio, visto che la meringata cessa di esistere poco alla volta, viene chiamato [[#Paziente incrementale|paziente incrementale]].
+- ##### Frasi a tre argomenti
+	- soggetto ``が`` oggetto ``を`` oggetto ``に`` verbo -``。``
+	- Si usa questa struttura qualora, oltre al soggetto e all'oggetto, il verbo richieda un'altro argomento, come un'altra entità coinvolta dall'azione, ossia un ***ricevente***.
+	- Esempio: in *Pierino regala dei fiori a Lulù*, il verbo *regalare* necessita un destinatario del regalo, un mittente del regalo, e cosa viene regalato. La frase finale risulterebbe essere *Pierino* ``が`` *fiori* ``を`` *Lulù* ``に`` regalare。
+	- Ciò si applica anche ad altri verbi come *insegnare*, che richiede: cosa viene insegnato, chi insegna, e a chi viene insegnato ciò che viene insegnato. 
+		- Nell'esempio, i fiori sono un paziente prototipico, poichè si spostano da Pierino a Lulù. Lulù non è una scatola in cui i fiori vengono riposti, ma è un'entità che agisce nell'azione, compiendo l'atto di accettare i fiori. Stessa cosa nella frase *Il professore insegna il giapponese agli studenti*, nella quale però il professore non perde il giapponese.
+- ##### Frasi a quattro argomenti
+	- I verbi che chiedono 4 argomenti, come *vendere* e *comprare* che richiedono, *agente che vende, oggetto venduto, entità che compra ed il prezzo*, ma uno di essi (come il prezzo, che viene definito ***corrispettivo*** può essere omesso, per poter così avere solo 3 argomenti.
+	- Il corrispettivo e l'oggetto della vendita sono sempre intercambiabili (*tu mi dai 1500yen e io ti do una cravatta o io ti do una cravatta e tu mi dai 1500yen*).
+- ##### Eccezioni
+	- Il verbo *incontrare* non può prendere ``を`` ma prende direttamente ``に`` come particella del secondo argomento / persona incontrata.
+	- Il verbo *[[#Il verbo sposare* in giapponese|sposarsi]]* non può prendere ``を`` ma prende ``と`` come particella del secondo argomento / persona sposata.
+
+Le informazioni extra vengono chiamate ***[[NOTE 1 ANNO - da sistemare/GIAPPONESE/TEORIA/2025-10-07-TUE#Gli aggiunti|aggiunti]]***.
+
+--- 
+#### Tipi di paziente
+
+Un paziente può essere di tipi diversi in base al verbo. Un tipo non esclude necessariamente un altro tipo.
+###### Paziente incrementale
+Argomento diretto di un verbo la cui referenza viene consumata o diminuita progressivamente dall’azione.
+	esempio: in *Pierino mangia la pasta*, *la pasta* cessa di esistere poco alla volta.
+###### Paziente prototipico
+Argomento che subisce un cambiamento di stato o posizione in modo diretto e [[#Paradigmatico|paradigmatico]]. Ciò succede con verbi che implicano *Creazione*, *Distruzione*, *Spostamento di luogo*.
+	 esempio: in *Pierino mangia la pasta*, *la pasta* viene trasformata, mentre in *Pierino guarda la tv*, *la tv* non subisce alcun cambiamento di stato o posizione.
+
+---
+#### Note varie
+
+###### Paradigmatico
+>In linguistica e semiotica: elativo ad un paradigma, ossia ad un insieme di elementi che condividono caratteristiche simili e possono sostituirsi l'un l'altro, o una relazione tra elementi  che occupano la stessa posizione in una struttura ma non coesistono.
+>In ruoli argomentali: un tipo di coinvolgimento esemplare o rappresentativo, all'interno di una categoria, associato a trasformazioni dirette causate da un'azione verbale.
+```
+Paradigmàtico agg. [dal gr. παραδειγματικός] (pl. m. -ci). – 1. Che serve di paradigma, cioè di esempio, di modello; che ha valore esemplare. In grammatica, che costituisce il paradigma, un paradigma. 2. In linguistica, rapporti p., i rapporti che intercorrono tra gli elementi della frase e gli elementi che virtualmente potrebbero alternarsi con essi nella frase, distinti dai rapporti sintagmatici che intercorrono tra gli elementi che si succedono nella frase (per es., data la frase mangio una pera, tra mangio e mangiai, o mordo, vedo, dipingo, ecc., tra una e la o questa, ecc. intercorrono rapporti paradigmatici, mentre tra mangio e una pera, tra una e pera intercorrono rapporti sintagmatici). ◆ Avv. paradigmaticaménte, non com., in modo paradigmatico; esemplarmente.
+Treccani
+```
+###### Il verbo *sposare* in giapponese
+
+Il motivo per cui sposare prende ``と`` e non ``に`` sta nel fatto che con ``と`` entrambi gli argomenti partecipano allo stesso modo, ossia entrambi potrebbero essere soggetti.
+La frase potrebbe essere sia *Pierino sposa Lulù* che *Lulù sposa Pierino*, quindi la frase può essere sia *Pierino* ``が`` *Lulù* ``と`` sposare。che  *Lulù*  ``が`` *Pierino* ``と`` sposare。
+Il soggetto tra i due viene scelto in più modi:
+- Per mettere enfasi (come in italiano), su magari chi dei due ha avuto l'iniziativa.
+- In base al soggetto di cui si stava parlando prima: se si sta parlando di Pierino tutto il tempo allora Pierino sarà il soggetto di questa frase.
+
+___
+#### Gli aggiunti
+
+In alcuni casi, alcuni argomenti sono opzionali, come nei verbi che ammettono 4 argomenti, ma che ne possono avere anche solo 3.
+Gli argomenti opzionali vengono chiamati aggiunti.
+Ad esempio, nella frase "*Pierino va a Firenze.*", il come va a Firenze è un'informazione extra. Questi aggiunti sono simili ma non uguali ai complementi di luogo, mezzo/strumento, unione, provenienza, destinazione e terminativi.
+In giapponese, per mezzo si può anche intendere, ad esempio, la lingua che si usa per comunicare (*mezzo di comunicazione*).
+
+___
+#### I pronomi personali soggetto
+
+I pronomi personali soggetto in giapponese si differenziano per genere e livello di cortesia.
+"*Io*" in giapponese può essere:
+- per gli uomini:
+	- ore
+	- boku (poco formale ma comunque usato)
+	- watashi (più formale e molto usato)
+	- watakushi (ancora più formale, raramente usato)
+	- wagahai (simile a watashi ma quasi inutilizzato)
+- per le donne:
+	- atashi
+	- watashi
+- per gli anziani
+	- washi (ormai in disuso)
+"*Tu*" in giapponese può essere:
+- omae
+- anata (molto formale, usato ad esempio su un palco)
+- otaku (un modo per dimostrare l'imbarazzo dovuto al non sapere il nome dell'altra persona)
+
+Generalmente non ci si da mai del tu: qualora non si sapesse il nome di qualcuno, bisognerebbe chiederlo a terzi, talvolta anche indicando.
+Per rivolgersi ad altri, si usano:
+- carica (come il mestiere o il titolo)
+- nome (per gli adulti con suffisso ``さん``, per i ragazzi ``くん``, per le ragazze ``ちゃん``).
+- "otaku"
+
+
+___
+#### Note varie
+
+I nomi non hanno ne genere ne numero. In alcuni casi, per chiarire genere e numero, si possono usare gli aggettivi.
+
+___
+#### Introduzione ai kanji
+
+I kanji principali sono 2136, contenuti in una lista decisa dal ministero dell'istruzione, e vengono chiamati ***jōyō kanji*** 常用漢字.
+Questi kanji sono lo standard per giornali, documenti pubblici ed istruzione.
+Di questi, 1006 sono chiamati ***kyouku kanji*** 教育漢字, ossia "*kanji educativi*".
+Alcuni kanji non inclusi nella lista possono comunque essere utilizzati come nomi, e fanno parte di una lista chiamata ***jinmeiyou kanji*** 人名用漢字, ossia "*kanji dei nomi di persona*".
+
+Come si cercano i kanji nel dizionario?
+- secondo il radicale
+- secondo il numero di tratti
+- (nei dizionari di calligrafia) secondo la lettura
+
+___
+#### Lettura dei kanji.
+
+In giapponese, un kanji ha più letture:
+Lettura cinese: ***on'yomi*** 音読み (lettura secondi il suono).
+Lettura giapponese: ***kun'yomi*** 訓読み (lettura secondo il significato).
+Ogni kanji ha una o più letture ***on*** e una o più letture ***kun***.
+
+Lettura kun:
+È una lettura basata sulla parola giapponese nativa.
+Si usa quando il ***kanji*** è da ***solo*** o con un ***okurigana*** (desinenza in hiragana)
+La pronuncia si scrive in hiragana.
+(esempio: 水 = みず = acqua)
+
+Lettura on:
+Pronuncia che deriva dal cinese antico
+Si usa soprattutto quando il ***kanji*** è ***combinato*** con altri canji nelle parole composte.
+La pronuncia si scrive in katakana.
+(esempio: 水 = スイ = acqua, si usa in parole come acquedotto)
+
+___
+
+#### Le varianti dell'on'yomi
+
+La lettura on ha più varianti, dovute ai diversi periodi storici e dagli ambienti dai quali i giapponesi li hanno tratti dai cinesi.
+Le letture sono le seguenti:
+- go'on 呉音: lettura antica, usata prevalentemente in parole legate al buddismo, introdotta tra il V e il VI secolo, basata sulla pronuncia della regione meridionale della Cina (Wu).
+- kan'on 漢音: usata in ambiti accademici, politici e giuridici, poichè venne introdotta in un periodo in cui ambasciatori cinesi e giapponesi iniziavano ad avere relazioni. Molto comune nei composti moderni. Introdotta nel VII-IX secolo, durante la dinastia cinese Tang come pronuncia ufficiale. (kan viene da han, ossia il gruppo etnico maggioritario in cina).
+- to'on 唐音: usata soprattutto per prodotti in commercio, cibo, e prodotti importanti. Introdotta dal X secolo attraverso scambi commerciali e culturali con la Cina. Visto che non è mai stata importata ufficialmente come pronuncia ed è entrata in uso in maniera frammentata è la meno comune, meno numerosa, ma più presente nel linguaggio comune.
+
+In to'on, ad esempio, esiste il kanji di sedia, per quanto è così poco utilizzato che per sedia ancora si usa il katakana.
+
+Le varianti di lettura on'yomi sono riportate nel dizionario.
+La lettura più frequente è la lettura kan'on.
+Non è necessario sapere di quale variazione di on'yomi è un determinato kanji, se serve saperlo la si cerca su un dizionario.
+Conoscere le varianti ci aiuta a capire perchè un kanji ha molte letture e a riconoscere dal contesto quale lettura usare, o se è necessaria una determinata lettura.
+
+___
+#### I radicali (bushu 部首)
+
+I kanji sono composti da diverse parti. Tra queste, il bushu è una parte speciale che spesso indica il significato generale o la categoria del kanji.
+Il bushu è un suggerimento su cosa riguarda il kanji: ad esempio, molti kanji legati all'acqua hanno il bushu "sanzui" "氵" (tre gocce d'acqua) > 海 (mare-umi)
+Nei dizionari giapponesi i kanji sono organizzati secondo il loro bushu.
+
+esempi:
+林 hayashi (bosco) < 木 ki hen (albero)
+鳩 hato (colomba) < 鳥 tori hen (uccello)
+
+Nomi dei tipi di radicali:
+Generalmente i radicali verticali che stanno a sinistra si chiamano hen, tori è un'eccezione.
+Se sono verticali a destra si chiamano tsukuri, se stanno in alto kanmuri (corona), se stanno in basso ashi (gambe), se racchiudono kamae.
+![[GIAPPONESE-001-material-POSIZIONI_RADICALI.png]]
+
+___
+#### L'ordine dei tratti: kakijun 書き順
+
+Su kakijun.jp si può cercare l'ordine dei tratti dei kanji più comuni.
+Il principio di base è: dall'alto in basso e da sinistra a destra.
+
+Movimenti di base: 
+- Tomeru 止める = fermare il tratto: si scrive una linea dritta e si conclude bloccando il movimento. Non serve fare un altro movimento per enfatizzare la fine del tratto.
+- Haneru 跳ねる = saltare leggermente: alla fine del tratto si fa un piccolo salto, in alto o diagonale, dando una spinta finale con la penna/matita/pennello
+- Harau 払う= spazzare via: i conclude il tratto scivolando via in modo fluido, come una scopa che spazza. La linea diventa più sottile verso la fine.
+
+___
+#### Il verbo
+
+Il verbo è una parola che generalmente descrivono azioni, ma possono anche esprimere condizioni, come *gioire*.
+In italiano però molto spesso, le condizioni vengono descritre dagli aggettivi, come nel caso di *essere felice*, dove *felice* è un aggettivo. Mentre in giapponese questa differenza non c'è.
+In italiano, nei vocabolari, il lemma è l'infinito, pochè è il modo più generale per descrivere il verbo, mentre in altre lingue come il latino non è così, e neanche in giapponese.
+In giapponese, nei dizionari, la forma indicata è il ***non passato affermativo piano***, dalla quale si possono ricavare tutte le altre forme.
+
+___
+#### Le forme del verbo
+
+Le principali forme del verbo sono le seguenti:
+- Tempo: passato / non passato
+- Negazione: affermativo/negativo
+- Livello di cortesia: piano/gentile (o informale/formale)
+
+| ***GENTILE***   | PRESENTE/FUTURO | PASSATO |
+| --------------- | --------------- | ------- |
+| **AFFERMATIVO** | ます              | ました     |
+| **NEGATIVO**    | ません             | ませんでした  |
+*In す e し non si pronuncia la vocale, mentre la ん viene considerata sempre una semi-vocale*
+Questi morfemi hanno sempre in comune "mas-".
+Il presente affermativo "mas-" è il più usato.
+Esempio di coniugazione: 
+*mangiare* > *taberu* > *taberimasu*, *taberimashita*, *arimasen*, *arimasendeshita*
+
+| ***PIANO***     | PRESENTE/FUTURO      | PASSATO |
+| --------------- | -------------------- | ------- |
+| **AFFERMATIVO** | forma del dizionario |         |
+| **NEGATIVO**    |                      |         |
+___
+#### Il verbo essere: ある
+
+| あります      | ありました        |
+| --------- | ------------ |
+| **ありません** | **ありませんでした** |
+Esempio di frase positiva: *Io sono uno studente.* 私は_学生で_あります。
+Generalmente si segue la struttura が-を-に
+In questo caso però l'oggetto non è prototipico, quindi si salta il を, e si usa で.
+Normalmente si usa が per il soggetto, ma in questo caso si può usare [[#La particella は|は]] (pron. wa), a discrezione del parlante.
+Esempio di frase negativa: *Io non sono giapponese* 私は日本人でわありません。
+In questo caso, ``でわ`` evidenzia che 私 (watashi) è qualsiasi cosa, ma NON È 日本人 (*giapponese*).
+
+___
+#### La particella は
+
+La particella ``は`` separa la frase in due parti:
+ - La parte a sinistra di ``は`` è l'informazione nota
+ - La parte a destra di ``は`` è l'informazione non nota
+Ad esempio, in 私は学生であります。watashi è l'informazione nota, mentre gakusei è l'informazione che si vuole dare/ricevere.
+Un soggetto con ``は`` vale finchè non viene sostituito.
+
+___
+#### Le frasi anguilla e le frasi gatto, です e でした
+
+Il verbo è la testa della frase, ciò che decide tutte le altre parole.
+In una frase come 私は学生であります。, si può togliere であります,  arrivando ad ottenere 私は学生。
+Però in questo caso si perdono molte cose:
+- La cortesia
+- Il verbo che da il senso alla frase
+- Il tempo
+Per riottenere Il livello di cortesia, si mette, al posto della frase rimossa, un fantoccio, che in questo caso è ``です``.
+Quindi, seguendo la frase d'esempio, la frase finale sarebbe 私は学生です。.
+``です`` comunica due cose:
+- L'intenzione di mantenere il livello di cortesia (*dare del lei*)
+- Il tempo presente
+
+``です`` e ``でした`` vengono definiti fantocci perchè imitano il verbo. 
+
+|                 | PRESENTE/FUTURO | PASSATO |
+| --------------- | --------------- | ------- |
+| **AFFERMATIVO** | です              | でした     |
+| **NEGATIVO**    | ø               | ø       |
+
+La frase *Io scelgo l'anguilla*, 私はうなぎにします。, presenta un paziente prototipico, che potrebbe non essere nemmeno al corrente dell'azione. Si può quindi togliere にします e sostituirlo con です, ma in un contesto generale non ci sarebbe chiarezza, poichè 私はうなぎです。potrebbe significare anche *io sono un'anguilla*. Quindi questo taglio si può fare solo ove il contesto lo permetta, come nel caso di un ordine al ristorante, dove è ovvio che l'anguilla è quello che si vuole ordinare.
+Queste frasi vengono chiamate ***frasi anguilla***.
+In alcuni casi, come articoli scritti, si evita di usare frasi anguilla.
+Le frasi in cui non vengono usati ne です ne でした, vengono chiamate ***frasi gatto*** (*dal libro "吾輩は猫である", [[NOTE 1 ANNO - da sistemare/GIAPPONESE/TEORIA/2025-10-07-TUE#I pronomi personali soggetto|Wagahai]] wa Neko de Aru, Io sono un gatto*).
+
+___
+#### Utilizzi e strutture del verbo essere
+
+Come in italiano, anche in giapponese si usa il verbo essere con più significati.
+Ad esempio, nel caso di *oggetto è in un posto*, dove essere ha il significato di *stare*, in giapponese si usa sempre *aru*, ma il luogo prende come particella ``に``, quindi la frase finale sarebbe "*soggetto* ``が`` *oggetto* ``に`` あります。". Per gli esseri viventi la struttura è differente.
+
+___
+#### I modificatori del nome
+
+I modificatori del nome vengono prima del nome stesso, e anch'essi hanno un proprio morfema.
+I morfemi degli ***aggettivi*** non corrispondono in alcun modo ai morfemi del nome. Il morfema non viene scelto separatamente ma è già compreso nella parola.
+Gli aggettivi che finiscono con ``い`` si comportano come verbi, mentre gli aggettivi che finiscono in ``な`` si comportano come nomi e possono essere usati come tali.
+
+Oltre agli aggettivi, ci possono essere altre parole insieme ad un nome, come ad esempio ***un altro nome***.
+Il nome, modificatore di un altro nome, specifica alcuni attributi. Ad esempio, in "*nome1* ``の`` *nome2* ...", il ``の`` può avere le stesse funzioni della preposizione *di* in italiano (*o delle preposizioni articolate derivate da essa*), significando possesso, appartenenza, rapporto, materiale, ma può anche avere anche la funzione di altre preposizioni: "*日本語の本*" può significare sia "*libro di giapponese* che *libro in giapponese*, oppure "*私のshashin*" può significare sia "*una foto che mi ritrare*" che "*una foto che ho scattato*" che "*una foto che mi appartiene*".
+
+Oltre ad aggettivi qualificativi e nomi, possono essere usati come modificatori anche gli aggettivi ***dimostrativi***:
+- ``この~``
+- ``その~``
+- ``あの~``
+
+Tutti i modificatori del nome competono per la posizione prima del nome.
+Generalmente vengono messi prima gli aggettivi dimostrativi, e successivamente gli aggettivi qualificativi e i nomi.
+
+Se non si specifica un nome dopo i dimostrativi allora al posto dei dimostrativi sopraelencati si usano ``これ``, ``それ``, ``あれ`` (*lett. questo/codesto/quello*).
+``この``, ``その``, ``あの``, vogliono sempre specificato l'oggetto a seguire.
+
+___
+#### Capitolo 1 みんあの日本語
+
+``でわ``, in "でわありません" può essere sostituito con "``じゃ``". でわ da più enfasi alla negazione.
+``方`` (*かた*) significa persona, come 人 (*ひと*), ma è più gentile.
+Per gli uomini si usa la forma *cognome*+さん, mentre per le donne si può usare anche *nome*+さん.
+Non è educato chiedere ad una persona come si chiama, ma è preferibile chiedere ad un terzo. L'unica alternativa è presentarsi, aspettandosi che l'altra persona faccia lo stesso, ma senza chiedere.
+Per chiedere chi è una persona, in ordine dal più formale al meno formale:
+- どなたの方
+- どなた
+- だれ
+
+___
+#### Note varie
+###### ともだち
+>da とも ossia "compare", persona che accompagna. Usato nelle scuole per i compagni, si può usare con significato di "amico".
+```
+------
+```
+Il monti, quando chiamati con nome proprio, non vengono chiamati, ad esempio ふじ山 ma ふじさん.
+
+___
+#### La particella も
+
+La particella も aggiunge il significato di "anche", e può essere sostituita a は/が.
+Esempio: サントスさんはブラジル人です。マリアさんもブラジルじんです。"Santos è brasiliano. Anche Maria è brasiliana.".
+Anche も come は, sottolinea il fatto che l'informazione che segue è nuova.
+
+___
+#### Possesso e pronome per l'oggetto.
+
+Per dire che un oggetto è di qualcuno normalmente si dice il nome dell'oggetto, ma ciò può essere omesso, usando al suo posto il pronome *nome+の*. Ciò però crea ridondanza, quindi si arriva alla fine ad avere solo il pronome di persona / la persona che possiede l'oggetto e un の.
+Non è dato sapere quale dei due の sia stato eliminato tra la particella e il pronome.
+*Esempio: わたしのかばん。"la mia valigetta", può essere anche transformato in わたしのの。, il secondo の funge da pronome. Però due の sono ridondanti, quindi si usa alla fine solo わたしの。*
+
+___
+#### note varie
+
+<ruby>歳<rt>さい</rt></ruby> per indicare gli anni di età si usa solo per indicare l'età degli altri, e non la propria. (*Secondo prof. Takechi si può fare*)
+
+なんさい e おいくつ sono la stessa cosa.
+
+È preferibile non autopresentarsi.
+
+こちら = この人 ma più rispettoso.
+
+<ruby>来<rt>き</rt></ruby>ました -> ました -> verbo al passato affermativo -> arrivare/provenire -> <ruby>イタリア<rt>ITALIA</rt></ruby><ruby>から<rt>PROVENIENZA</rt></ruby>来ました。
+
+Per contare non si usano し、しち、く、ma よん、なな、きゅう.
+
+Un designatore rigido è un nome che designa un'entità nel tempo anche se essa cambia: ad esempio i 3 moschettieri rimangono 3 moschettieri nonostante diventino 4.
+
+___
+#### Note del riassunto della scorsa lezione.
+
+それは何の<ruby>雑誌<rt>ざっし</rt></ruby>ですか。-> Di che cos'è quella rivista?
+コンピュータの雑誌ざっしです。-> È una rivista riguardante i computer. / che parla di
+コンピュータのです。-> È riguardante i computer. / parla di
+
+Grazie all'utilizzo del pronome の, <ruby>雑誌<rt>ざっし</rt></ruby> può essere omesso nella risposta, avendo così solo コンピュータの, che significa "quello/uno che ha a che fare con -"
+
+___
+#### こそ
+
+こそ è una particella che significa "no è proprio questa cosa", che accentua molto più di が/は. (こちらこそ。 ->  È mio il piacere / Sono io ad essere onorato)
+
+___
+#### Capitolo 3 みんあの日本語
+
+ここは può essere tipo di luogo o nome di luogo: (è un'aula/è la P4)
+
+<ruby>受付<rt>うけつけ</rt></ruby>はここです。Il ricevimento è qui.
+In questo caso, ここ non è identità, ma è derivante da ここにあります。che diventa ここにです。
+
+___
+#### こちら、そちら、あちら、どちら
+
+Le particelle こちら, そちら, あちら, どちら hanno più funzioni/significati:
+- sostituire ここ、そこ、あそこ、どこ, in quanto più formali.
+
+___
+#### ください
+
+ください è un verbo, che significa "*per favore mi dia*"; vuole を all'oggetto chiesto.
+In alternativa ad を,  può essere indicata una prestazione richiesta.
+
+___
+
+I KANJI SI ANALIZZANO SEMPRE DA DESTRA VERSO SINISTRA
+NON SI SCRIVE MAI *OU* PER L'ALLUNGAMENTO DELLA VOCALE MA *Ō*.
+
+___
+#### Capitolo 4 みんなの日本語
+
+La linea del tempo:
+
+- l'altro ieri おととい・一昨日
+- ieri きのう・昨日
+- oggi きょう・今日
+- domani あした・明日
+- dopodomani あさって・明後日
+Ognuno di questi è un segmento. I vari segmenti compongono una scala. Ogni segmento ha un "*nome proprio*" (come la data).
+
+Deittici: parole che si riferiscono a qualcosa in base a chi è a pronunciarla, o a quando vengono pronunciate (l'11 novembre è oggi, ma domani l'11 novembre sarà ieri, quindi, mentre 11 novembre rimane fisso, i significati di "oggi" e "ieri" variano col passare del tempo)
+Deissi: sistemi di deittici (ad esempio こ・そ・あ・ど)
+La deisse è un sistema dittico di tempo.
+Anche espressioni come "ogni giorno" sono deittici.
+
+In giapponese esistono due modi completamente diversi per indicare, in una frase, quando succede qualcosa.
+- usando le date
+- usando le deissi di tempo
+
+I deittici non ammettono particelle.
+Le date si comportano come nomi, e vogliono に come particella, tranne in pochi casi in cui non hanno particelle.
+I giorni della settimana non hanno un comportamento fisso ma variano in base a dei criteri ben precisi.
+
+いま (adesso) è un punto adimensionale, poichè non appena lo si pronuncia è già nel passato.
+
+___
+NOTA:
+
+Su Ariel varie schede fatte dal prof, come una tabella con tutti i こ・そ・あ・ど.
+
+___
+*`` su Ariel pdf con i deittici di tempo``*
+___
+####  Le ore: 時 (じ)
+
+N-時 indica principalmente l'inizio del segmento di tempo di ora (quindi le "in punto"), ma può essere usato per indicare l'intero segmento (dalle :00 alle :59.99.99...).
+
+から・まで sono particelle di spazio ma possono essere usate come particelle di tempo (considerando l'asse del tempo uno spazio in cui ci si muove, avanti/indietro)
+から・まで sono le uniche due particelle che possono essere messe subito di fianco al verbo essere, senza usare です.
+
+___
+#### する
+
+I nomi si differenziano in nomi comuni e propri in italiano, oltre che in sostantivi, in astratti (sensazioni, stati, azioni/condizioni) come *felicità*, *stanchezza* o *studio*, *gioco*, *ritorno*.
+In giapponese, non sempre per un nome esiste un verbo corrispettivo (*studio* -> *studiare*). Ad esempio in italiano succede con parole come *matrimonio* (esiste il verbo *sposarsi* ma è un qualcosa di separato).
+
+In giapponese, per i nomi che non hanno un verbo, si aggiunge す (nei dizionari indicato come する, ma si comporta come す, quindi cambiando nella sillaba in ``i`` (し) quando coniugato -> します).
+Un esempio è *studiare*: べんじょうする -> べんきょうします. (勉強~)
+*Mike Miller studia giapponese* -> まいく・ミーラさんは日本語を勉強します。
+
+___
+#### Vari aggiunti
+
+- mezzo/strumento で
+- stato in luogo で (dove viene fatto qualcosa)
+- destinazione / moto a luogo へ (verso), direzione
+- moto a luogo (destinazione) o luogo in cui esiste qualcosa / tempo に (a)
+- accompagnamento と
+
+Il luogo in cui si svolge un'azione non rientra tra gli argomenti del verbo, poiché ogni verbo accade in un luogo, e quindi sono aggiunti.
+
+___
+#### Coniugazione dei verbi
+
+| ましょう              |             |         |
+| ----------------- | ----------- | ------- |
+| **forma gentile** | non-passato | passato |
+| affermativo       | ます          | ました     |
+| negativo          | ません         | ませんでした  |
+
+| a               |                      |         |
+| --------------- | -------------------- | ------- |
+| **forma piana** | non-passato          | passato |
+| affermativo     | forma del dizionario | ~た      |
+| negativo        | ~ない                  | ~なかった   |
+
+| IRU-ERU | CONSONANTE+U |
+| ------- | ------------ |
+| -る+ない   | -う+あない       |
+
+来る diventa però こらい e non くらい  
+する diventa però しない e non すない  
+
+あう　(会う）-> う è un rimasuglio di "wu"(𛄟) e quindi あう diventa あわない  
+
+ない non è altro che un aggettivo  
+Per aggettivo si intende una parola che descrive, quindi verbo+ない è un aggettivo che indica l'assenza dell'azione  
+Nel dizionario ない significa "inesistente" (食べない = assenza di mangiare), aggiungendo です si può fare la forma gentile  
+Per questo in forma piana passata negativa ない diventa なかった  
+
+In giapponese in una frase si possono fare 4 negazioni (doppia negazione è affermazione)  
+
+Le negazioni secondo il Minna No Nihongo fino all'unità 19
+
+| ~    |     |       | spiegazione, significato                                                                                                             |
+| ---- | --- | ----- | ------------------------------------------------------------------------------------------------------------------------------------ |
+| ない   |     |       |                                                                                                                                      |
+| なかった |     |       |                                                                                                                                      |
+| ない   | と   | いけません | forma di dovere: "bisogna fare" (due negazioni = affermativo)-> と = se, え(いけ) = dovresti, significa "non è possibile se non fai"<br> |
+| なくて  |     | いけません |                                                                                                                                      |
+| なくて  | も   | いいです  |                                                                                                                                      |
+| なければ |     | なりません | forma di obbligo o dovere                                                                                                            |
+| ない   | で   | ください  | richiesta gentile di non fare un'azione -> "per favore, non fare questa cosa" (なくてください non esiste)                                   |
+
+Queste sono le forme gentili, ma esistono anche le forme piane  
+
+___
+#### Gli aggettivi di capacità, capacità assente, capacità avanzata, abilità; e azioni prima di altre azioni
+
+Aggettivi come 上手（な） ed 下手（な） indicano l'abilità a fare qualcosa, questo qualcosa è indicato dalla particella が, mentre al soggetto la particella が->は  
+Per se stessi si usa とくい al posto di 上手 e にがてな al posto di 下手  
+
+サントスさんは　サッカー（？）　上手ですね。 -> come capire che particella mettere? visto che 上手 è a due argomenti, ed uno ha は mentre l'altro ha が, qui manca が  
+Quindi per capire che particella manca, generalmente bisogna guardare cosa c'è subito a destra  
+
+日本へ来る前に、日本語を勉強しました。 prima di venire in giappone, ho studiato giapponese  
+食事*する*前に、手をあらいます。prima di mangiare, si lavano le mani  
+食事***する*** -> si toglie il suru (decapitazione) e la particella di caso (che in questo caso non c'è) e si mette, in questo caso, の -> 食事***の***前に、...  
+食事 = atto di mangiare -> 食事する = pasteggiare  
+
+quantità di tempo + mae ni = "fa-addietro" （五年前に）5 anni fa  
+Xができますか。sei capace di X? hai abilità-capacità in X? (X è un'azione)  
+
+覚 -> ~かく (cinque sensi, しかく = vista), さめる e さます sono svegliarsi nel senso di aprire gli occhi (quindi prima さまる・さめす e poi おきます)  
+薬を飲んで = assumere la medicina via bocca -> 飲んで = assumere via bocca  

@@ -79,9 +79,11 @@ Col tempo ci si rende conto che si può venire meno all'obbligo di legge (le gei
 La fondatrice del kabuki è ritenuta essere una attrice itinerante (non ho capito il nome) che faceva spettacoli, in cui faceva finta di andare in trance come scusa per spogliarsi. Un giorno lo fa alla riva di un fiume e viene sanzionata, ma passa alla leggenda come fondatrice del kabuki.  
 
 I chõnin erano a conoscenza della legge e di tutto ciò che verteva su di loro. I chõnin sono la classe più numerosa perché varia dalla cameriera ad un mercante che fa spedizioni per lo shogun. Il marchio è avere a che fare con il denaro. Sono nell'ultimo gradino della società, ma mantengono il paese. I chõnin non hanno terre, che sono dei samurai.  
-I chõnin sono sotto controllo dello shogun continuamente, e vengono sanzionati pesantemente. Uno shogun arriva persino a vietare ai chõnin di vestire abiti di una determinata seta per impossibilitarli a sbandierare la loro ricchezza, come per dire "smettetela di ostentare la vostra ricchezza, se avete i soldi tenetevelo per voi".  
+I chõnin sono sotto controllo dello shogun continuamente, e vengono sanzionati pesantemente. Uno shogun arriva persino a vietare ai chõnin di vestire abiti di una determinata seta per impossibilitarli a sbandierare la loro ricchezza, come per dire "smettetela di ostentare la vostra ricchezza, se avete i soldi tenetevelo per voi".  vest
 
-Tana Saburo è un onnakata (un attore kabuki uomo che interpreta donne). Iniziò a studiare e fare kabuki a 5 anni, nonostante non fosse figlio di attori kabuki. Semplicemente gli venne chiesto cosa volesse fare da grande e lui rispose "l'attore kabuki".  
+Quindi i samurai erano obbligati ad avere una spada lunga ed una corta sempre in vista, ma anche i chõnin avevano un'obbligo sui vestiti, con Netsuke, Obi, Inro, Ojime, capelli lunghi con codino...  
+
+Tana Saburo (nome d'arte, l'attuale è Tama Saburo V) è un onnakata (un attore kabuki uomo che interpreta donne). Iniziò a studiare e fare kabuki a 5 anni, nonostante non fosse figlio di attori kabuki. Semplicemente gli venne chiesto cosa volesse fare da grande e lui rispose "l'attore kabuki".  
 
 Ogni attore kabuki si specializza in un ruolo specifico o un tipo di spettacolo specifico (come comico o drammatico o fantastico...) senza mai cambiarlo, e negli stessi tipi di spettacoli ci sono dei personagi simbolo che non cambiano mai (come Colombina o Arlecchino per Goldoni), che rispecchiano una tipologia umana (l'arrogante, lo stupido, il saggio...). Anche se avevano dei nomi i personaggi. Esisteva un persoaggio femminile che doveva rispecchiare determinate espressività. Le ragazze nelle storie kabuki spesso vanno incontro alla morte.  
 Le donne sono spesso o disgraziate, o sfortunate, o vivono pene d'amore. Ci sono anche varie storie con personaggi femminili storici.  
@@ -101,3 +103,95 @@ A differenza delle tende del sipario occidentali, il tendone kabuki si apre vers
 Nel kabuki c'è sempre una passerella che passa in mezzo al pubblico. In ogni singola storia kabuki c'è sempre una scena che racconta un percorso, fisico o psicologico; che viene fatta sulla passerella, mentre sul palco ci sono le scene "d'azione". La passerella si chiama 花道 (hanamichi, strada dei fiori). Il personaggio che vive il percorso, fisico o psicologico, percorre la hanamichi, molto lentamente e spesso fermandosi, mettendosi in posizioni specifiche bloccandosi completamente, chiamate kata. Tramite queste posizioni trasmette emozioni come felicità o rabbia. Il successo di un'attore si gioca per la maggior parte sull'hanamichi, e l'attore deve riuscire sia a coinvolgere il pubblico che a mantenere le posizioni bloccate. Le kata non possono essere cambiate, devono essere le stesse del periodo Edo, e la regia non può cambiarle. Non possono essere cambiati neanche i vestiti (da qui l'importanza delle stampe). Nelle stampe si mostra sia il vestito dell'attore, sia il fatto che questi fosse capace e abilissimo a svolgere un determinato kata.  
 
 Un onnagata ci mette 3 ore a truccarsi (da solo). Le sopracciglia devono essere ridisegnate sopra la posizione naturale come in periodo Heian, la bocca ridisegnata deve essere più piccola, e bisogna sbiancare persino la schiena, dato che il kimono è sensuale solo se si mostra la nuca. La parrucca ha un peso considerevole. Un onnakata ha magari anche 4 kimono addosso, e sono kimono originali o uguali a quelli del periodo Edo.  
+
+L'editoria giapponese attuale si basa sugli stessi fondamenti dell'editoria Edo. Non tutti i giapponesi leggono le stesse cose, ma l'editoria giapponese ha offerta per qualsiasi cosa, qualsiasi genere, qualsiasi costo, qualsiasi utenza.  
+Un editore giapponese si diversifica, e non si specializza.  
+
+Tra le stampe troviamo anche i manuali di floricultura.  
+
+Il ceto samuraico ed i contadini delle zone rurali non fruivano dell'editoria, che invece veniva prodotta e consumata dai chõnin.  
+
+I samurai non potevano sposarsi o divorziare se non con un consenso esplicito dallo shogun in persona, così lo shogun poteva mantenere sotto controllo le alleanze sul territorio.  
+
+Le donne samurai gestivano personalmente il patrimonio, e spesso prendevano i voti e poi andavano in convento portandoseli.  
+
+Se una donna chõnin stava con un uomo violento, l'unica sua via di fuga era scapparsi e rifuguarsi in un tempio Kamakura. I tempi kamakura erano zone franche e nessuno poteva fare loro nulla; l'alternativa era convincere la propria famiglia a riprendersi lei, spingendo il marito a ripudiarla, ma non tutte le famiglie accettavano.  
+
+C'è un mercato sotterraneo, con costi elevatissimi, e persino azioni in vendita e libri di quotazioni, in cui vengono venduti anche gli shunga (春画), ossia stampe pronografiche, che lo Stato cerca di bandire.  
+Molti artisti fanno una cosa intermedia, in cui non producono uno shunga ma si sollecita la fantasia del lettore.  
+
+Gli artisti erano spesso conosciuti con il nome proprio.  
+
+Hishikawa Moronobu (菱川師宣, 1618-1694) era specializzato in stampe dei quartieri del piacere. Faceva opere intermedie tra shunga e non (come descritte sopra).  
+
+Suzuki Harunobu (conosciuto con il suo nome personale e non di famiglia) (鈴木春信, circa 1725-1770) si distingue per sfumature di colore e per lo stile delicato. I momenti intimi che ritrae sono innocenti.  
+
+Kitagawa Utamaro è il più famoso di tutti in occidente, È noto per i tratti femminili (Bijinga = immagini di beità), ma ha fatto anche stampe in cui viene ritratta la quotidianità.  
+
+Kuniyoshi è molto noto anche in occidente. È noto peri suoi gatti, che rappresentano tipologie umane (in forma di satira).  
+
+Toshusai Saraku si specializza in attori kabuki, e gli onnagata in particolare.  
+
+Più ricche erano le famiglie più potevano ottenere un nome di famiglia (tipo il cognome), che veniva comprato. Ovviamente non è un nome di casato.  
+Chi non aveva un nome di famiglia (la maggioranza) veniva indicato con il luogo (tipo Leonardo *Da Vinci*).  
+
+I nomi venivano passati o di padre in figlio, o da padre a figlio di amici, o da maestro ad allievo.  
+
+Per i Bushu queste arti erano carta straccia, pubblicità... loro collezionavano altro.  
+La cultura chõnin è fatta da loro per loro, per i loro bisogni e per le loro ambizioni. Sono l'ultima classe sociale e si mantiene così.  
+
+Katsushika Hokusai (conosciuto anche lui col nome personale e non di famiglia) (葛飾北斎, 1760-1849) è famoso per "sotto l'onda di Kanagawa (1830)" e "Brezza in un limpido mattino" (il Fuji rosso).  Ai tempi viaggiare era difficile e le persone che non viaggiavano non conoscevano certi luoghi.  
+Hokusai creò anche la prima pubblicazione con la parola "manga" (漫画, bozzetto)  nel titolo, in una serie di 15 volumi. Non è satira ma è divertente, ed è un manuale su come fare le stampe e per gli artisti sulle posizioni del corpo e del viso per disegnare (e altro).  
+
+(Andõ) Utagawa Hiroshige (歌川広重, 1797-1858) usa colori molto accesi e particolari, ed è specializzato in paesaggi e rappresentazioni dell'economia del tempo.  
+
+I tatuaggi erano visti male ma non troppo, e servivano a distinguere le classi lavoratrici, tanto che ad un certo punto arrivano ad identificare la piccola criminalità.  
+
+Per paese blindato si intende che solo lo shogunato può conoscere il mondo esterno, ma i daimyo devono comunque conoscere le tecnologie e le competenze, e trasmetterle ad alcuni operanti.  
+Con il miglioramento dell'economia interna e il miglioramento del tenore di vita, aumenta il tempo a disposizione per lo svago, tra quartieri del piacere, kabuki, giochi di società (soprattutto in occidente con le carte).  
+Iniziano ad andare di moda gli Hyakumonogatari Kaidankai (raduni per 100 storie di fantasmi), dove le persone si incontravano la notte portando le candele e raccontandosi le vicende di fantasmi, per poi spegnere la propria candela. Alla centesima candela spenta sarebbe apparso un fantasma.  
+
+Storia di Oiwa: Oiwa è la moglie di un mercante, è affettuosa, ma il marito si innamora della vicina. Lui non si sente di chiedere il divorzio perché non vuole andare contro la famiglia di lei, e allora decide di ucciderla (ma facendolo sembrare un incidente) utilizzando una crema che regala alla moglie, ma che ha un ingrediente corrosivo. Alla morte di lei lui si sposa con la vicina ma lo spirito di Oiwa comincia a tormentare lui e la sua nuova famiglia apparendo la notte da una lanterna (in alcune illustrazioni lei è la lanterna), con l'aspetto che aveva alla morte (faccia corrosa e volto deturpato e pochi capelli), fino alla morte di lui.  
+Oiwa (che si chiamava Tamiya Iwa) era veramente esistita ed aveva fatto scalpore.  
+
+- banchõ sarayashiki: la magone dei piatti a banchõ  
+
+- okiku che emerge dal pozzo (tsukioka yoshitori, 1839 - 1892)  
+
+- in una altra versione di okiku lei che esce dal pozzo è fatta di piatti (1830)  
+
+(sono altre due storie di fantasmi ma non ho ascoltato bene)  
+
+Botandõrõ: la lanerna delle peonie (Tsukiora Yoshitori, 1839-1892): due persone si mettono insieme ma uno dei due per lavoro deve andare in province lontane, e giura che tornerà, ma durante il viaggio incontra un amico con problemi finanziari e quindi allunga il viaggio per aiutarlo. Quando lui torna a casa gli viene detto che lei si è uccisa (rifiutando il cibo) per il dolore perché lei pensava lui non sarebbe tornato. Una notte però vede lei che corre con una domestica al suo seguito,  la domestica aveva una lanterna con le peonie. Lui la raggiunge e la invita ad entrare (iinsieme alla domestica), dicendo che gli avevano detto che era morta etc... I due stanno tutto il tempo a fare l amore, tanto che lui trascura il lavoro. Vivono solo d'amore da settimane, e un suo servitore si rende conto di ciò e controlla spiando dal foro della chiave, e nota che lui sta scpando con un cadavere e lei in realtà era uno spettro. Il servitore allora chiama l'esorcista.  
+
+Esistono shunga in cui è disegnato l'amplesso tra lui ed il cadavere.  
+
+La storia di Kiyohime (sempre di Tsukioka Yoshitori) (hime significa principessa ma non inteso come sangue reale, solo come donna di un certo livello): lei è la figlia di un abate buddhista (in un'altra versione è la figlia di un mercante Edo). Nella versione dell'abate, lui è il responsabile del controllo dei fedeli, e apre le porte a tutti i fedeli, fornendo vitto ed alloggio. Una sera arriva un estremamente giovane ed estremamente bel monaco. Il monaco seduce Kiyo e passano la notte insieme. La mattina dopo lui si rende conto di ciò che ha fatto, e di aver violato il voto di castità, quindi se ne va dal convento senza avvisare lei ma solo salutando il padre abate. Lei si rende conto di essere stata abbandonata. Lui scappa attraverso un fiume tramite una barca, lei però si trasforma in un drago marino e lo raggiunge. Lui scappa e si rifugia in una campana di un tempio. Lei se ne accorge tramite l'olfatto, allora si attorciglia nella campana e inizia a sparare fuoco. Lui dentro la campana su cui veniva sputato fuoco muore.  
+
+In tutte le storie se i capelli di lei sono mossi e tenuti male allora è lo spirito vendicativo.  
+
+Verso metà 1800, verso la fine del periodo Edo-Tokugawa, vengono dati permessi speciali ad alcuni stranieri per entrare in Giappone (studiarsi Lafcadio Hearn).  
+
+Uemura Shõen faceva vari dipinti, tra cui la Signora di Rokujõ del Genji Monogatari, nel momento in cui si morde i capelli e inizia la vendetta.  
+
+Le kitsune sono le volpi, e possono essere solo donne. Le kitsune sono crudeli ma a volte sono vittime. La volpe degli Ainu è estremamente crudele e prova a rubare la vita di una ragazza in carne ed ossa.  
+
+In Giappone c'è il teatro delle marionette, ma è molto più serio e complesso rispetto aile marionette occidentali.  
+
+Kuzunoha è una ragazza che viene aiutata da un uomo chõnin, i due si innamorano e si sposano, e lei diventa un'ottima moglie. Loro fanno un figlio. Lei però è una volpe (lui non se ne è mai accorto) e lei è costretta a tornare nel territorio degli spiriti di volpe, e quindi deve dire addio a marito e figlio. Il figlio (Abe no Seimei) però ha anche dei poteri visto che lei era uno spirito volpe, ed esiste un'altra storia su di lui. In questa storia si racconta lo strazio di lei nell'addio alla famiglia.  
+
+SI dice (ancora oggi) che le volpi, la notte di capodanno, devono leggere i presagi per il raccolto dell'anno che verrà (le volpi sono protettrici e derivano dal dio Inari, il dio del riso, che non può essere visto quindi ci sono le kitsune).  
+
+Le volpi non perdono mai la coda, ma la nascondono sotto il kimono.  
+
+Netsuke = bottoni per fissare le robe del vestito chõnin.  
+
+Oltre agli spettri, ai fantasmi, e alle kitsune, esistono i demoni: gli oni. I demoni possono essere anche animali, tipo i tanuki.  
+
+I giapponesi pensano che le kitsune esistano davvero, e sono convinti anche di incontrarle. Le kitsune vanno rispettate.  
+
+I kappa sono compatibili con la vita umana, ma la società kappa è molto più responsabile, educata, e pulita, rispetto alla corrotta società umana.  
+
+I rokurokubi sono spettri dal collo flessibile e che può diventare lunghissimo.  
+
+GLi tsuchigumo sono grandi ragni, spesso sono eroi militari del passato.  
