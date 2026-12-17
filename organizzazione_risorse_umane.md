@@ -255,13 +255,13 @@ Ci sono varie **teorie** di modalità di leadership:
 
 - teorie **contingenti**: l'**efficacia** della leadership **dipende** dalla **situazione** in cui ci si trova  
 
-- teorie di **processo**: sono **spiegati** i **processi attraverso cui si sviluppa** la **relazione tra** i **leader** e i **collaboratori**  
+- teorie di **processo**: sono **spiegati** i **processi attraverso cui si sviluppa** la **relazione tra** i **leader** e i **collaboratori**
 
 Esistono due dimensioni della leadership (**Burton & Obel**):  
 
 - **propensione alla delega**: tendenza dei leader ad affidare ad altri manager o collaboratori dei compiti; se c'è poca propensione alla delega si rischia di venir sopraffatti  
 
-- **avversione all'incertezza**: ci si focalizza sui minimi dettagli proprio per evitare situazioni avverse; l'atteggiamento è reattivo e non proattivo (non si analizzano i rischi preventivamente ma si agisce dopo che li si incontrano)  
+- **avversione all'incertezza**: ci si focalizza sui minimi dettagli proprio per evitare situazioni avverse; l'atteggiamento è reattivo e non proattivo (non si analizzano i rischi preventivamente ma si agisce dopo che li si incontrano)
 
 Considerando l'**attitudine alla delega** asse X e l'**avversione all'incertezza** asse Y:  
 
@@ -271,16 +271,179 @@ Considerando l'**attitudine alla delega** asse X e l'**avversione all'incertezza
 
 - **capo reparto**: bassa propensione alla delega ed alta avversione all'incertezza; **monitora** le **azioni** e l'**operato**; non delega il potere decisionale ed **utilizza procedure standardizzate**, **adattandosi** bene all'**ambiente esterno prevedibile**  
 
-- **architetto**: alta attitudine alla delega ed alta avversione all'incertezza; pone **attenzione** sia al **breve** che al **lungo termine**; sia alle **attività operative** che a **strategia**, a **procedure**, e all'**innovazione**; ha un **buon equilibrio** tra **accentramento** e **laissez-faire**; è sempre **informato** su **ciò che accade in azienda**; **valorizza** i **contributori**; e la **strategia** è **mista** tra difensiva ed offensiva  
+- **architetto**: alta attitudine alla delega ed alta avversione all'incertezza; pone **attenzione** sia al **breve** che al **lungo termine**; sia alle **attività operative** che a **strategia**, a **procedure**, e all'**innovazione**; ha un **buon equilibrio** tra **accentramento** e **laissez-faire**; è sempre **informato** su **ciò che accade in azienda**; **valorizza** i **contributori**; e la **strategia** è **mista** tra difensiva ed offensiva
 
 Il **leader** ha maggior **successo** se ha una spiccata **intelligenza emotiva**, ossia la **capacità** di **gestire se stessi** e le **proprie relazioni** in **modo efficace**, composta a: consapevolezza di se, autoregolazione, motivazione, empatia, e abilità sociale.  
 
 Esistono 6 **tipi di leadership**:  
 
-- **coercitivo** -> "fai quello che ti dico" - utilizzato in situazioni di emergenza  
+- **coercitivo** -> "fai quello che ti dico" - utilizzato in situazioni di **emergenza**  
 
-- **autoritario** -> "seguitemi" - utilizzato quando l'azienda è alla deriva, è meno efficace quando il leader non è l'unico ma ha dei collaboratori brillanti che lo mettono in ombra  
+- **autoritario** -> "seguitemi" - utilizzato quando l'**azienda** è alla **deriva**, è **meno efficace** quando il **leader non** è l'**unico** ma ha dei **collaboratori** brillanti che **lo mettono in ombra**  
 
-- **affiliativo** -> "le persone al primo posto" - focus esclusivo sulla gratificazione, ma porta ad un mancato riconoscimento di una cattiva performance; è comunque efficace quando ci sono problemi nel team, per motivare le persone in situazioni di stress  
+- **affiliativo** -> "le persone al primo posto" - focus esclusivo sulla **gratificazione**, ma porta ad un **mancato riconoscimento** di una **cattiva performance**; è comunque **efficace** quando ci sono **problemi nel team**, per **motivare** le persone **in situazioni di stress**  
 
-- **democratico** -> "cosa ne pensi?" ...
+- **democratico** -> "cosa ne pensi?" - le **persone** si sentono **parte** di un **progetto**, dar **voce** ai **dipendenti**, possono esserci **riunioni** in cui **non** si arriva ad una **decisione** unanime  
+
+- **pace setting** -> "fai come faccio io" - i **dipendenti** sono **auto-motivati** ed altamente **competenti**, **se non** si è **allineati** con le **capacità** e le **competenze del leader** si verifica un **sovraccarico** di **aspettative**  
+
+- **coaching** -> "prova a fare così" - obiettivo di **crescita** e **sviluppo** del **potenziale** dei **subordinati**
+
+#### clima organizzativo
+
+Il **clima** è la **percezione dei lavoratori** rispetto all'**ambiente lavorativo** e si divide in:  
+
+- clima **organizzativo**: la **percezione condivisa** dei **dipendenti** sull'**ambiente psicologico** dell'azienda  
+
+- clima **psicologico**: la **percezione individuale** o **collettiva** di **esperienze organizzative**, come eventi affettivi; **bias cognitivi** e **distorsioni percettive** del clima **portano a conseguenze negative**
+
+La **tensione** è il livello di **stress** dell'**ambiente lavorativo**.  
+
+La tensione si esplora tramite **questionari** (**indagini di clima**), e ci sono due indicatori per comprendere la qualità del clima organizzativo:  
+
+- **turnover**: quante **persone se ne vanno o hanno intenzione di andarsene**  
+
+- **propensione al cambiamento**: grado con cui le **persone** sono disposte a **modificare comportamenti** davanti a **sfide impreviste**
+
+Considerando la propensione al cambiamento asse X e la tensione asse Y:  
+
+- **comunità** (bassa propensione al cambiamento e bassa tensione): **emozioni gradevoli** come calma e relax, **flusso aperto e poco formalizzato**, c'è **fiducia reciproca** e **si crede nel leader**, **saldo ancoraggio** alle **proprie convinzioni**, ed **indisposizione** al **cambiamento anche quando** il **sistema** risulta **non** più **adeguato**  
+
+- **squadra** (alta propensione al cambiamento e bassa tensione): **emozioni positive**, **comunicazione bottom-up**, si raggiungono **compromessi** e si **negoziano soluzioni alternative**  
+
+- **gabbia** (bassa propensione al cambiamento e alta tensione): **emozioni spiacevoli**, **conflitto elevato** e **morale basso**, **non necessariamente distruttivo** o **negativo** in assoluto, molto **utile** per fini di **efficienza** organizzativa  
+
+- **task force**: (alta propensione al cambiamento e alta tensione): **ansia**, **angoscia** e **rabbia costituiscono** il **motore** del **cambiamento**, e l'**apertura** al **cambiamento** è **alimentata dal disagio avvertito sul gap** della **situazione attuale**, il **contesto** è molto **competitivo**
+
+#### sistemi di coordinamento e controllo
+
+Questi **sistemi** sono **strumenti** e **metodi** adottati per **collegare unità** di **posizioni amministrative** e **supportare** la **reattività dell'assetto organizzativo** ai **cambiamenti ambientali** o alle **richieste** di **nuove performance**. Ne esistono 7 tipi:  
+
+- economico-finanziario  
+
+- marketing  
+
+- strategico  
+
+- del personale  
+
+- produzione  
+
+- organizzativo  
+
+- risk management / qualità
+
+Sono sistemi di **supporto** al **processo decisionale**.  
+
+Si notano due dimensioni:  
+
+- **decentramento**: **attribuzione** delle **responsabilità** del **coordinamento** e **controllo a sotto-unità** dell’azienda **e/o a singole posizioni manageriali** di **livello intermedio** 
+  e non ad un livello apicale della gerarchia aziendale
+
+  - alto: **informazione** viene resa **disponibile** a **tutti** gli operatori aziendali 
+
+  - basso: **informazione** viene resa **disponibile** solamente ad **alcuni** livelli organizzativi
+
+- **formalizzazione**: il **grado** in cui l'**azienda specifica** esplicitamente e **con precisi documenti** l'insieme di **regole** da adottare **per governare il modo** in cui viene svolto il **lavoro**
+
+Considerando il decentramento asse X e la formalizzazione asse Y:  
+
+- **famiglia**(basso decentramento e bassa formalizzazione): **assenza** di veri e propri **sistemi**, **informazione informale** e **poco elaborata**, il **capo dirige** e decide **come** deve essere svolto il **lavoro**  
+
+- **mercato** (alto decentramento e bassa formalizzazione): **autonomia delle persone** con maggiore **propensione** a **rischio** ed **innovazione**  
+
+- **ufficio** (basso decentramento e alta formalizzazione): l'**informazione** è **disponibile solo** al **vertice** aziendale, e le **decisioni** prese **dai vertici** si trasformano in **regole** veicolate **ai sottoposti**, **pecca** di **creatività** e **flessibilità**  
+
+- **mosaico/clan** (alto decentramento e alta formalizzazione): l'**azienda** è **sofisticata**, il **sistema** è molto **costoso** e **complicato**;  
+
+  - **mosaico**: alto decentramento  
+
+  - **clan**: alta formalizzazione
+
+#### sistemi informativi e di gestione della conoscenza
+
+Questi sistemi sono **strumenti** e **modalità**, solitamente digitali, utili per **gestire** i **flussi informativi**, **acquisire** quindi **informazioni** dall'**esterno**, e così **generare**, **condividere**, ed **archiviare**, la **conoscenza aziendale**.  
+
+- la **conoscenza tacita**: ossia conoscenza che le persone hanno ma che **non** è mai stata **scritta** da nessuna parte  
+
+- la **quantità di informazioni**: volume **complessivo** di **dati** e informazioni che una **azienda** può e deve **raccogliere-elaborare**
+
+Considerando la conoscenza tacita asse X e la quantità di informazioni asse Y:  
+
+- **event driven** (bassa conoscenza tacita e bassa quantità di informazioni): le **comunicazioni interpersonali** sono un modo per **generare** e **trasferire informazioni**, e di sviluppare **innovazioni**; caratteristico di semplici organizzazioni  
+
+- **people driven** (altaconoscenza tacita e bassa quantità di informazioni): viene enfatizzato il **trasferimento** della **conoscenza posseduta** direttamente dalle persone, **desumibili** dai loro **comportamenti**, ma **non** si riesce a **formalizzare** tutto  
+
+- **data driven** (bassa conoscenza tacita e alta quantità di informazioni): si applica ad **aziende** che devono **elaborare volumi elevati** di **informazioni** e farlo in **modo sistematico** ed **intelligente**  
+
+- **relationship driven** (alta conoscenza tacita e alta quantità di informazioni): si fa ricorso a **modalità** di **information processing** che combinano **tecnologie digitali avanzate ed elevate competenze delle risorse umane**, le **persone** rimangono **titolari** della loro **conoscenza** ma all'**occorrenza** è possibile accedere alla **conoscenza tacita** di altri; **se** una **persona non** è **capace** di fare una cosa gli **altri si mobilitano** per **spiegare** ciò che **loro hanno fatto**, costituendo così **sistemi di relazione**; l'unica **difficoltà** è quella di **costruire** la **fiducia**
+
+#### sistemi di compensation e benefit
+
+I gruppi di sistemi comprendono una serie di **sistemi gestionali** che vengono messi in atto dall'organizzazione (come la logica che l'azienda applica per pagare le persone).  
+
+I sistemi di **incentivo** sono strumenti progettati per incoraggiare determinate **azioni** o **comportamenti**, e si ricevono particolari **benefici** in termini **economici**, e si applicano se sono:  
+
+- **accettati**: le persone fanno un senso a questi incentivi, capiscono e spiegano perché esistono  
+
+- **percepiti come equi**: ossia come **funzionali** all **sviluppo** dell'**organizzazione** (**non** per forza come **giusti**)  
+
+- **interiorizzati**: le persone dovrebbero aderire **non per guadagnare ma** perché il **comportamento** è quello **desiderato**
+
+Le **scelte** relative al **sistema di incentivi** rientrano tradizionalmente nella più **ampia azione di controllo** esercitata dal **management**, e si distingue in:  
+
+- **controllo comportamenti**: il sistema di incentivi ha lo **scopo** di **indurre** gli individui a **conformarsi** a standard, regole, e procedure, in quanto si desiderano comportamenti conformi a regole  
+
+- **controllo risultati**: si persegue con determinazione un **obiettivo** di **performance**, e **non interessano** i **comportamenti** impiegati per raggiungerli
+
+Si possono inoltre notare due dimensioni:  
+
+- **merito**: si riferisce a **cosa** si sta **pagando**, visto che il sistema di incentivi può **pagare comportamenti** intesi come conformazione a regole standardizzate e procedure (ossia **merito basso**) oppure **pagare risultati** come obiettivi di performance (**merito alto**)  
+
+- **diffusione**: si riferisce a **chi** viene **pagato** ed indica il **grado** di **diffusione** degli **incentivi**, visto che possono essere **pagati** i **singoli** individui **o gruppi** di persone
+
+Considerando il merito asse X e la diffusione asse Y:  
+
+- **personal play** (merito e diffusione bassi): si riferisce sia al **contratto formale** che al **contrasto psicologico**, a fronte della conformità a regole e al rispetto degli orari di lavoro, l'**ambiente** è **poco dinamico**, le **attività** sono di **routine** e vengono premiate le persone che fanno ciò che viene chiesto  
+
+- **bonus based** (merito alto e diffusione bassa): gli incentivi sono corrisposti **individualmente** in funzione del **raggiungimento** dei **risultati**, basandosi sulla performance individuale; l'**ambiente esterno** è **variabile**, ed è tipico della **macrostruttura divisionale**; si rischia però che le **persone imbroglino** per ottenere il bonus  
+
+- **job-skill pay**: (merito basso e diffusione alta): gli incentivi sono corrisposti **collettivamente** a tutti **coloro** che occupano **identiche posizioni** in azienda, le organizzazioni tendono a costruire gruppi con competenze simili, così da pagarle in maniera uguale senza differenziazioni tra singoli individui  
+
+- **profit/gain sharing** (alto merito e alta diffusione): ci si basa su principi di **cooperazione** e **collaborazione**, la **condizione di attivazione** è la **convinzione** del fatto che il **contributo** e la **performance individuale** siano **collegati** alla **performance aziendale**  
+
+  - **profit sharing**: si **condivide** con i lavoratori una prestazione positiva dell'azienda (soldi)  
+
+  - **gain sharing**: se c'è una **riduzione di costi** questa parte di risparmio va ai lavoratori
+
+#### assetti organizzativi in contesti geografici distribuiti
+
+La **globalizzazione** si basa sul vendere e comprare in più paesi (esportazione e produzione).  
+
+Le **aziende** che vendono **solo** in **un paese** sono quelle **più esposte** perché le loro **performance dipendono** da ciò che succede in quell'**unico paese**.  
+
+I processi stanno cambiando, tra il covid e l'interruzione di forniture globali dalla Cina, che hanno causato un forte ripensamento sulla possibilità di avere catene di fornitura più piccole.  
+
+Se un paese dovesse venire meno, si potrebbe bypassare e accedere ad una catena di fornitura diversa (meno paesi e più vicini):  
+
+- da **off shoring** a **friend shoring**: portare aziende di **fornitura** in **paesi amici**, che non siano ostili  
+
+- da **off shoring** a **re shoring**: portare il **processo produttivo** nel **paese d'origine**  
+
+Le due dimensioni sono:  
+
+- **reattività locale**: scelta di aprire **diverse sedi** in **differenti aree** geografiche per rispondere o anticipare **bisogni** che emergono dal **territorio** o dai customers (personalizzazione del prodotto)  
+
+- **optional sourcing**: localizzazione delle **operazioni** nel **luogo** di **maggiore vantaggio**, spesso **motivato** dalle **materie prime**  
+
+Considerando la reattività locale asse X e l'optional sourcing asse Y:  
+
+- **esportazione** (poca reattività locale e **zero optional sourcing**): l'azienda **concentra** le proprie **attività** in un **unico luogo**, i **processi locali** sono **centralizzati** e la **strategia** è mirata ad offrire **prodotti standardizzati** in tutto il mondo  
+
+- **multidomestico** (**reattività locale massimizzata** e poco optional sourcing): l'**approccio** è **decentralizzato** ed i **prodotti** venduti sono più **sofisticati** ed ad un **prezzo maggiore** perché più **vicina** ai gusti del **consumatore**  
+
+- **internazionale** (reattività locale bassa e optional sourcing alto): creazione di **centri di eccellenza** o **hub** per **ciascuno** dei principali **prodotti** realizzati, gli **hub** sono **localizzati** in maniera tale da **massimizzare** il processo di **optional sourcing**, ed il **lavoro** si trova il più possibile **vicino** alle **risorse**; oltretutto si fa **global sourcing**, ossia si cercano **condizioni vantaggiose globalmente senza** però fare **personalizzazione locale**; l'**obiettivo** è fare un **prodotto standard** ed **economico**  
+
+- **transnazionale** (alta reattività locale ed alto optional sourcing): **combina** il modello **internazionale** con quello **multidomestico**, la catena di **fornitura non** ha un **paese** di **riferimento**, **a volte** è centralizzata nel luogo d'**origine**, mentre **altre volte** è collocata **in modo** da rendere **efficiente** l'**approvigionamento** delle risorse, mentre **altre ancora** è distribuita per cercare di **rispondere** al meglio alle **esigenze** che emergono nelle **varie aree**  
+
+#### ibridi, archetipi, metafore

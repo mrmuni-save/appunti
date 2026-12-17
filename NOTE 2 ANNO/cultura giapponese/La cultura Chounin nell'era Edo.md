@@ -158,7 +158,7 @@ Oiwa (che si chiamava Tamiya Iwa) era veramente esistita ed aveva fatto scalpore
 
 - okiku che emerge dal pozzo (tsukioka yoshitori, 1839 - 1892)  
 
-- in una altra versione di okiku lei che esce dal pozzo è fatta di piatti (1830)  
+- in una altra versione di okiku lei che esce dal pozzo è fatta di piatti (1830)
 
 (sono altre due storie di fantasmi ma non ho ascoltato bene)  
 
@@ -194,4 +194,30 @@ I kappa sono compatibili con la vita umana, ma la società kappa è molto più r
 
 I rokurokubi sono spettri dal collo flessibile e che può diventare lunghissimo.  
 
-GLi tsuchigumo sono grandi ragni, spesso sono eroi militari del passato.  
+Gi tsuchigumo sono grandi ragni, spesso sono eroi militari del passato.  
+
+Il sushi nasce perché i chõnin dovevano nascondere il pesce fresco (prelibatezza, lusso) alla polizia (perché lo shogun ne aveva abbastanza dello sfoggiare la ricchezza dei chõnin), e visto che c'erano leggi per limitare i chõnin anche solo sui vestiti, i chõnin sfoggiavano anche le prelibatezze, soprattutto a teatro, e quindi per via di queste leggi sono obbligati a nascondere il cibo (come? mettendo il pesce fresco che era lusso nel riso acetato).  
+
+Lo shogun vietò l'import da altre regioni di cibo, doveva essere tutto km0, per distribuire la ricchezza meglio, ma i chõnin volevano comunque mangiare prelibatezze esterne, quindi dovevano spesso importare cibo. Per importare il pesce, ed evitare le pattuglie di polizia, nascondono il cibo nel riso acetato (aceto per rallentare la decomposizione del pesce). La polizia aveva carta bianca.  
+
+Il sushi come lo conosciamo oggi nasce a fine 1800 con le bancarelle di Tokyo, perché dovevano essere piccoli bocconcini da poter assaggiare, mangiare e prendere, alle bancarelle.  
+
+La letteratura nel periodo Edo è di massa, perché vengono stampati tantissimi libri e ne vengono fatti un sacco nuovi, e il tasso di alfabetizzazione è altissimo.  
+
+Per letteratura si intende l'interagire tra libri, kabuki, teatro di marionette etc...  
+
+Nasce il furigana, perché non tutti sanno tutti i kanji. Dapprima iniziarono i monasteri con i kanji religiosi, poi il furigana iniziò ad essere usato anche nei libri piccanti.  
+
+Ihara Saikaku (井原西鶴, 1642-1693) decide di fare lo scrittore come professione, ed è il primo a farlo (considerare la scrittura una professione), e quindi è considerato il padre della letteratura giapponese.  
+
+Una delle opere più famose di Saikaku è "Kõshoku ichidai onna" (好色一代女), tradotto in Italia come "vita di una donna licenziosa", ossia vita di una donna di alto rango, che però commette l'errore di instaurare una relazione con una persona di un altro rango, e viene quindi allontanata. Non avendo più reddito va a lavorare per un ricco mercante. Dopo averla assunta, il ricco mercante, dopo averla assunta, viene obbligata (controvoglia) dal mercante ad avere rapporti, ma la moglie li scopre. Allora il mercante da la colpa alla donna e la allontana. Lei diventa quindi una prostituta e poi una mendicante.  
+
+Hiraga Gennai (平賀源, 1728-1780) nelle sue storie attacca varie persone e varie classi. Prima narra ad alta voce, poi scrive nero su bianco. Fa un uso massiccio del turpiloquio.  
+
+Chikamatsu Mozaimon (checkare come si scrive) è contemporaneo ad Ihara, e collaboravano, scambiandosi favori. Oltre a scrivere Chikamatsu lavora con-per il kabuki.  
+
+Un bambino non è considerato un essere umano ma solo un essere vivente in formazione (che quindi si può sopprimere o vendere) fino ai 3 anni di età. Quando lo shogun Tsunayoshi (buddhista) se ne accorge istituisce la pena di morte per chi abbandona o rende in schiavitù dei minori.  
+
+Tsunayoshi diventa shogun da adulto e rimane al potere per tanti anni.  
+
+Altre leggi di Tsunayoshi sono le leggi di protezione degli animali.  
